@@ -1,0 +1,22 @@
+# PostgreSQL backup files
+backups/
+*.backup
+*.dump
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Generated Java statistics files
+statistics/
+
+# Temporary files
+*.log
+*.tmp
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
